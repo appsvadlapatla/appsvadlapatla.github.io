@@ -93,7 +93,8 @@
             text-decoration: none;
         }
 
-        h1 {
+        h1,
+        .section-heading {
             font-family: ui-serif, Georgia, "Times New Roman", serif;
             font-size: 32px;
             font-weight: 700;
@@ -247,8 +248,9 @@
             <p class="subtitle">A quiet, private baby logbook designed for your family's earliest days.</p>
         </header>
 
+        <main>
         <div class="section">
-            <div class="icon-box" style="background: rgba(91, 119, 146, 0.15);">📱</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(91, 119, 146, 0.15);">📱</div>
             <div class="section-content">
                 <h2>Stays on Your iPhone by Default</h2>
                 <p>Everything you log, including nursing sessions, bottles, expressed milk, diapers, sleep, solids, growth check-ins, health notes, and baby photos, stays strictly on your iPhone unless you opt in to iCloud Family Sync. We never transmit or store your data on developer servers.</p>
@@ -256,15 +258,15 @@
         </div>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(91, 119, 146, 0.15);">☁️</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(91, 119, 146, 0.15);">☁️</div>
             <div class="section-content">
                 <h2>Optional iCloud Family Sync</h2>
-                <p>If you choose to turn on iCloud Family Sync or invite a partner or caregiver in Nursery Settings, your baby's logs and live timers sync directly through Apple's private and shared iCloud databases across Apple IDs. You can assign Can Make Changes or View Only access and revoke sharing at any time—no SwaddleBean account required.</p>
+                <p>If you choose to turn on iCloud Family Sync or invite a partner or caregiver in Nursery Settings, your baby profiles, photos, logs, and live timers sync directly through Apple's private and shared iCloud databases across Apple IDs. You can assign Can Make Changes or View Only access and revoke sharing at any time, with no SwaddleBean account required.</p>
             </div>
         </div>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(184, 74, 36, 0.14);">✋</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(184, 74, 36, 0.14);">✋</div>
             <div class="section-content">
                 <h2>No Accounts, Ads, or Tracking</h2>
                 <p>SwaddleBean has no sign-ups, analytics, advertising SDKs, or subscriptions. We never sell or share your family's data because we never collect or see it.</p>
@@ -272,7 +274,7 @@
         </div>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(93, 116, 82, 0.16);">🔒</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(93, 116, 82, 0.16);">🔒</div>
             <div class="section-content">
                 <h2>Protected on Device</h2>
                 <p>Your logs are stored locally on your iPhone and protected by your device passcode, Face ID, or Touch ID, working offline with no internet connection required.</p>
@@ -280,7 +282,7 @@
         </div>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(168, 120, 58, 0.16);">🔔</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(168, 120, 58, 0.16);">🔔</div>
             <div class="section-content">
                 <h2>Optional Permissions</h2>
                 <p>Local notifications are completely optional, configured independently per baby, and only used for reminders you turn on. Choosing a baby photo uses Apple's system photo picker without granting access to your full photo library.</p>
@@ -288,7 +290,7 @@
         </div>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(184, 74, 36, 0.14);">🩺</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(184, 74, 36, 0.14);">🩺</div>
             <div class="section-content">
                 <h2>Medical Disclaimer</h2>
                 <p>SwaddleBean is a personal family logbook, not a medical device, and does not provide medical advice, percentiles, diagnosis, or treatment. Health temperatures are strictly manual user-entered logs. Always consult a qualified healthcare provider before making any medical decisions or with questions regarding your child's feeding, growth, temperature, or medications.</p>
@@ -296,21 +298,21 @@
         </div>
 
         <div class="section" id="terms">
-            <div class="icon-box" style="background: rgba(168, 120, 58, 0.16);">📄</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(168, 120, 58, 0.16);">📄</div>
             <div class="section-content">
                 <h2>Terms &amp; Safe Use</h2>
                 <p><strong>As-Is Software &amp; Apple Standard EULA:</strong> SwaddleBean is licensed under Apple's Standard Licensed Application End User License Agreement and is provided "as is" and "as available," without warranties of any kind. To the maximum extent permitted by law, the developer is not liable for any indirect, incidental, or consequential damages arising from use of the app.</p>
-                <p><strong>Reminders, Sync &amp; Backups:</strong> Local notifications and optional iCloud Family Sync depend on iOS, Focus modes, battery settings, and Apple iCloud availability and are best-effort conveniences—never rely on SwaddleBean as a medical monitor or critical medication alarm. Because we do not store your data on developer servers, please export periodic JSON backups if you wish to keep an independent copy of your logs.</p>
+                <p><strong>Reminders, Sync &amp; Backups:</strong> Local notifications and optional iCloud Family Sync depend on iOS, Focus modes, battery settings, and Apple iCloud availability and are best-effort conveniences. Never rely on SwaddleBean as a medical monitor or critical medication alarm. Because we do not store your data on developer servers, please export periodic JSON backups if you wish to keep an independent copy of your logs.</p>
             </div>
         </div>
 
         <header id="support" style="margin-top: 72px; margin-bottom: 36px;">
-            <h1>Support &amp; Help</h1>
+            <h2 class="section-heading">Support &amp; Help</h2>
             <p class="subtitle">Questions or feedback about SwaddleBean? We are happy to help.</p>
         </header>
 
         <div class="section">
-            <div class="icon-box" style="background: rgba(91, 119, 146, 0.15);">✉️</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(91, 119, 146, 0.15);">✉️</div>
             <div class="section-content">
                 <h2>Contact Support</h2>
                 <p>Email us directly anytime at <a href="mailto:avadlapatla.apps+support@gmail.com">avadlapatla.apps+support@gmail.com</a>.</p>
@@ -319,7 +321,7 @@
         </div>
 
         <div class="section" id="faq">
-            <div class="icon-box" style="background: rgba(93, 116, 82, 0.16);">❓</div>
+            <div class="icon-box" aria-hidden="true" style="background: rgba(93, 116, 82, 0.16);">❓</div>
             <div class="section-content">
                 <h2>Frequently Asked Questions</h2>
                 <div class="faq-list">
@@ -350,6 +352,7 @@
                 </div>
             </div>
         </div>
+        </main>
 
         <footer>
             <p>SwaddleBean &middot; Version 4.0 &middot; Last updated December 2026</p>
