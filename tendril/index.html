@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Tendril · Privacy Policy &amp; Support</title>
-  <meta name="description" content="Privacy Policy and Support for Tendril: Daily Budget Planner for iPhone. 100% on-device budgeting with zero accounts, zero tracking, and zero bank logins.">
+  <meta name="description" content="Privacy Policy and Support for Tendril: Daily Budget Planner for iPhone. Private budgeting that stays on your iPhone, with no account or bank login required.">
   <style>
     :root {
       --bg-light: #f7f5f0;
@@ -420,8 +420,8 @@
       </div>
       <h1>Privacy Policy &amp; Support</h1>
       <p class="lead">
-        Tendril is built on one clear rule: your spending history belongs exclusively to you.
-        Zero accounts, zero cloud servers, zero analytics trackers, and zero linked bank logins.
+        Tendril is built on one clear rule: your spending history belongs to you.
+        Everything stays on your iPhone, with no account or bank login required.
       </p>
 
       <div class="facts-grid">
@@ -431,11 +431,11 @@
         </div>
         <div class="fact-card">
           <div class="fact-label">Storage</div>
-          <div class="fact-value">100% On-Device SwiftData</div>
+          <div class="fact-value">Local on Your iPhone</div>
         </div>
         <div class="fact-card">
-          <div class="fact-label">AI, OCR &amp; Voice</div>
-          <div class="fact-value">Local on Your iPhone</div>
+          <div class="fact-label">Receipts &amp; Voice</div>
+          <div class="fact-value">Processed on iPhone</div>
         </div>
         <div class="fact-card">
           <div class="fact-label">Developer</div>
@@ -446,7 +446,7 @@
 
     <section id="privacy" class="panel" aria-labelledby="privacy-heading">
       <h2 id="privacy-heading">Privacy Policy</h2>
-      <p class="section-meta">Effective Date: November 22, 2026 · Applies to Tendril (<code>com.abhinav.tendril</code>) and Tendril Widgets (<code>com.abhinav.tendril.widgets</code>)</p>
+      <p class="section-meta">Effective Date: December 12, 2026 · Applies to Tendril (<code>com.abhinav.tendril</code>) and Tendril Widgets (<code>com.abhinav.tendril.widgets</code>)</p>
 
       <p>
         Tendril does not operate user accounts, remote databases, advertising networks, crash telemetry SDKs, or third-party analytics.
@@ -464,31 +464,38 @@
         <li>Usage analytics, IP addresses, or device fingerprinting signals</li>
       </ul>
 
-      <h3>2. Local Storage, App Group &amp; Biometric Lock</h3>
+      <h3>2. Local Storage, App Group, Spotlight &amp; Biometric Lock</h3>
       <ul>
-        <li>Your budgets, entries, goals, and preferences are stored solely on your iPhone in an encrypted local SwiftData database protected with <code>FileProtectionType.completeUntilFirstUserAuthentication</code>.</li>
-        <li>A lightweight read-only snapshot is shared privately inside your device's encrypted App Group container (<code>group.com.abhinav.tendril</code>) so your Home Screen widgets, Lock Screen widgets, and Control Center buttons display up-to-date figures without launching the main app.</li>
-        <li>Optional Face ID or Touch ID locking uses Apple's on-device LocalAuthentication framework and masks presented sheets in the iOS App Switcher. Tendril never accesses or stores biometric data.</li>
+        <li>Your budgets, entries, goals, and preferences are stored solely on your iPhone in an encrypted local SwiftData database (<code>TendrilStoreV1.store</code>) inside your device's App Group container (<code>group.com.abhinav.tendril</code>), protected with <code>FileProtectionType.completeUntilFirstUserAuthentication</code>.</li>
+        <li>A lightweight read-only snapshot is stored alongside it in the same on-device App Group container so your Home Screen widgets and Lock Screen widgets display up-to-date figures without launching the main app. Control Center buttons act as quick launch shortcuts into Tendril.</li>
+        <li>When Biometric Lock is off, Tendril indexes your recent local expenses and goals in a private on-device iOS CoreSpotlight index so you can find them privately on your iPhone. Enabling Face ID, Touch ID, or Passcode Lock immediately clears Spotlight entries, redacts widgets, redacts Siri/Shortcuts snippets, and removes unredacted renewal notifications.</li>
+        <li>Optional Face ID, Touch ID, or Passcode locking uses Apple's on-device LocalAuthentication framework and masks presented sheets in the iOS App Switcher. Tendril never accesses or stores biometric data.</li>
       </ul>
 
-      <h3>3. On-Device Camera, Photos, PDF &amp; Speech Processing</h3>
+      <h3>3. On-Device Camera, Photos, PDF, Speech, Ask Your Garden &amp; Notifications</h3>
       <ul>
-        <li><strong>Camera &amp; Photos:</strong> When you scan a paper receipt or import an image or PDF, Tendril parses it locally on your iPhone using Apple Vision text recognition, PDFKit, and on-device Apple Intelligence (Foundation Models) to pre-fill merchant, date, category, and line items. Original images and PDFs are never uploaded to external servers.</li>
-        <li><strong>Microphone &amp; Speech Recognition:</strong> Spoken entries are transcribed locally on-device using Apple's Speech framework solely to populate an expense draft for your confirmation.</li>
+        <li><strong>Camera &amp; Photos:</strong> When you scan a paper receipt or import an image or PDF (including via Drag &amp; Drop), Tendril parses it locally on your iPhone using Apple Vision text recognition, PDFKit, and on-device Apple Intelligence (Foundation Models) to pre-fill merchant, date, category, and line items. Original images and PDFs are never uploaded to developer servers.</li>
+        <li><strong>Microphone &amp; Speech Recognition:</strong> Spoken entries are transcribed locally on-device using Apple's Speech framework solely to populate an expense draft for your confirmation. Optional iOS system asset downloads (such as Apple speech models) use Apple infrastructure.</li>
+        <li><strong>Ask Your Garden (On-Device Q&amp;A):</strong> Questions about your monthly spending are answered locally on-device using Apple Intelligence (Foundation Models) when available, or Tendril's deterministic offline analyzer.</li>
+        <li><strong>Local Notifications &amp; Shortcuts:</strong> Optional daily reminders and 2-day recurring renewal alerts are scheduled locally via <code>UNUserNotificationCenter</code> (and redacted automatically when Biometric Lock is enabled). Optional iOS Shortcuts / Wallet transaction automations run entirely on your device.</li>
       </ul>
 
       <h3>4. Exports, Backups &amp; Complete Deletion</h3>
       <ul>
-        <li>You can export your ledger anytime as CSV, JSON, a Check-In summary card (with an option to hide exact amounts), or a printable one-page Monthly Almanac PDF through the standard iOS Share sheet.</li>
-        <li>Deleting entries inside Tendril removes them immediately from your local database. You can also erase all local data in Settings, and uninstalling Tendril removes its database and App Group container from your iPhone.</li>
+        <li>You can export your ledger anytime as CSV, JSON, a Check-In summary card (with an option to hide exact amounts), or a printable one-page Monthly Almanac PDF through the standard iOS Share sheet. You are responsible for maintaining backups of any records you wish to keep.</li>
+        <li>Tendril itself does not connect to iCloud or developer servers; however, standard iOS device backups (such as iCloud Backup or encrypted computer backups, if enabled in your iOS Settings) may include local app container files under Apple's system backup policies.</li>
+        <li>Deleting entries inside Tendril removes them immediately from your local database. You can also erase all local data in Settings (which wipes your database, cached travel rates, temp exports, Spotlight index, widget snapshot, and scheduled notifications), and uninstalling Tendril removes its database and App Group container from your iPhone.</li>
       </ul>
 
-      <h3>5. Children, Contact &amp; Policy Updates</h3>
+      <h3>5. Children, Support Emails, Privacy Rights &amp; Disclaimers</h3>
       <p>
-        Tendril collects zero personal information from users of any age (rated 4+). If a future update ever introduces optional cloud features, this policy will be updated clearly before any change takes effect. Privacy questions can be emailed to <a href="mailto:avadlapatla.apps+tendril@gmail.com?subject=Tendril%20Privacy">avadlapatla.apps+tendril@gmail.com</a>.
+        Tendril collects no personal information in the app from users of any age (rated 4+). If you choose to email support at <a href="mailto:avadlapatla.apps+tendril@gmail.com?subject=Tendril%20Privacy">avadlapatla.apps+tendril@gmail.com</a>, we use your email address and message only to reply to your inquiry and delete correspondence upon request (including under GDPR, CCPA/CPRA, and similar privacy laws). If a future update ever introduces optional cloud features, this policy will be updated clearly before any change takes effect.
       </p>
       <p>
-        <em>Disclaimer:</em> Tendril is a personal budgeting tool and does not provide financial, tax, or investment advice.
+        <em>Disclaimers &amp; Limitation of Liability:</em> Tendril is a personal budgeting journal for informational and reference purposes only and does not provide financial, tax, accounting, legal, credit, or investment advice. Receipt OCR, PDF parsing, voice transcription, and on-device Apple Intelligence summaries can contain recognition or categorization errors; always review scanned or dictated entries before saving. Offline Travel FX default exchange rates are approximate static reference estimates, not live market or card-issuer settlement rates; enter your trip or card rate for accuracy. Tendril is provided "AS IS" without warranties of any kind, and to the maximum extent permitted by applicable law, the developer is not liable for indirect, incidental, or consequential damages, data loss, or budgeting decisions made from self-reported records.
+      </p>
+      <p>
+        <em>Trademarks:</em> Apple, iPhone, iOS, App Store, Face ID, Touch ID, Siri, Spotlight, Apple Pay, Apple Wallet, Apple Card, Apple Intelligence, and Shortcuts are trademarks of Apple Inc., registered in the U.S. and other countries. Tendril is independent and not affiliated with or endorsed by Apple Inc.
       </p>
     </section>
 
@@ -503,7 +510,7 @@
             <ol>
               <li>Tap and hold the green <strong>+</strong> button in the dock (or tap the scanner icon inside Quick Add) and choose <strong>Scan Receipt</strong>.</li>
               <li>Frame a paper receipt in the live viewfinder, tap the folder icon at bottom-left to import from Photos or Files (PDF/images), or tap the clipboard icon at top-right to paste a screenshot.</li>
-              <li>On-device Vision OCR and Apple Intelligence extract the merchant, date, total, and line items. Uncheck excluded items or choose a split (<strong>Full</strong>, <strong>÷2</strong>, <strong>÷3</strong>, <strong>÷4</strong>) before saving.</li>
+              <li>Tendril reads the store, date, total, and line items directly on your iPhone. Uncheck excluded items or choose a split (<strong>Full</strong>, <strong>÷2</strong>, <strong>÷3</strong>, <strong>÷4</strong>) before saving.</li>
             </ol>
           </div>
         </details>
@@ -512,7 +519,7 @@
           <summary>How does offline Voice Entry work?</summary>
           <div class="faq-body">
             <p>
-              Tap and hold <strong>+</strong> and select <strong>Voice</strong> (or launch Voice Entry from Control Center or Siri), then speak naturally such as <em>"Fourteen dollars for coffee at Blue Bottle"</em>. Transcription and parsing run locally on your iPhone.
+              Tap and hold <strong>+</strong> and select <strong>Dictate by Voice</strong> (or launch <strong>Voice Expense</strong> from Control Center or Siri), then speak naturally such as <em>"Fourteen dollars for coffee at Blue Bottle"</em>. Transcription and parsing run locally on your iPhone.
             </p>
           </div>
         </details>
@@ -537,10 +544,10 @@
         </details>
 
         <details>
-          <summary>How do I enable Face ID or Touch ID lock?</summary>
+          <summary>How do I enable Face ID, Touch ID, or Passcode lock?</summary>
           <div class="faq-body">
             <p>
-              Open <strong>Settings</strong> and toggle <strong>Face ID Lock</strong> on. Tendril automatically locks when you leave the app, masks open sheets in the App Switcher, and redacts sensitive figures on widgets and Spotlight search.
+              Open <strong>Settings</strong> and toggle <strong>Face ID Lock</strong>, <strong>Touch ID Lock</strong>, or <strong>App Lock</strong> on. Tendril automatically locks when you leave the app, masks open sheets in the App Switcher, and redacts sensitive figures on widgets, Spotlight search, Siri snippets, and renewal notifications.
             </p>
           </div>
         </details>
@@ -550,7 +557,7 @@
           <div class="faq-body">
             <ul>
               <li><strong>Widgets:</strong> Long-press your Home Screen or Lock Screen, tap <strong>Edit &gt; Add Widget</strong>, and search for <strong>Tendril</strong> to add Botanical Canopy or Waterfall Savings Goal widgets.</li>
-              <li><strong>Control Center:</strong> Open Control Center, tap <strong>+</strong> (top-left), choose <strong>Add a Control</strong>, and search <strong>Tendril</strong> to pin Quick Add, Scan Receipt, or Voice Entry.</li>
+              <li><strong>Control Center:</strong> Open Control Center, tap <strong>+</strong> (top-left), choose <strong>Add a Control</strong>, and search <strong>Tendril</strong> to pin <strong>Log Expense</strong>, <strong>Scan Receipt</strong>, <strong>Voice Expense</strong>, or <strong>Spending Timeline</strong>.</li>
             </ul>
           </div>
         </details>
@@ -569,7 +576,7 @@
     </section>
 
     <footer>
-      &copy; 2026 Abhinav Vadlapatla · Tendril for iPhone · Built with zero trackers.
+      &copy; 2026 Abhinav Vadlapatla · Tendril for iPhone · Private on your device.
     </footer>
   </main>
 </body>

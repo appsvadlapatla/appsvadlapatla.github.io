@@ -435,23 +435,25 @@
     <section class="pocket-hero" aria-label="Overview">
       <p class="pocket-eyebrow">Every purchase, in its place</p>
       <h1>Privacy Policy &amp; Support</h1>
-      <p>Duecove keeps your receipts, return deadlines, and warranties completely on your iPhone. No accounts, no tracking, and no third-party servers.</p>
+      <p>Duecove keeps your receipts, return deadlines, and warranties on your iPhone, with no account or external servers.</p>
     </section>
 
     <section class="slip" id="privacy" aria-labelledby="privacy-heading">
-      <p class="slip-meta">Last updated: November 25, 2026</p>
+      <p class="slip-meta">Last updated: December 11, 2026</p>
       <h2 id="privacy-heading">Privacy Policy</h2>
-      <span class="summary-pill">Data Not Collected · Private &amp; Local-First</span>
+      <span class="summary-pill">Data Not Collected · Stored on Your Device</span>
 
-      <p>Duecove is built as a private, local-first archive. We do not operate user accounts, analytics SDKs, advertising frameworks, or external servers that receive your purchase history or receipt scans.</p>
+      <p>Duecove keeps your purchase records on your device. We do not operate user accounts, analytics SDKs, advertising frameworks, or external servers that receive your purchase history, emails, browsing activity, or receipt scans.</p>
 
       <h3>Where your data lives</h3>
       <ul>
         <li><strong>Purchase slips and deadlines</strong>: Your store names, prices, return cutoffs, warranty dates, serial numbers, and store preferences are stored locally in SwiftData on your device.</li>
         <li><strong>Receipt files in Apple Files</strong>: Scanned receipt photos and imported PDFs are saved by year as standard files in your local <code>On My iPhone &gt; Duecove</code> folder. Your files stay strictly on your device and are never uploaded to any external server.</li>
-        <li><strong>On-device Vision OCR</strong>: Text recognition for scanned receipts and imported PDFs runs strictly on your device using Apple's Vision framework. Images and text are never uploaded to any third-party service.</li>
-        <li><strong>Claim Packet PDFs and backups</strong>: Generated Proof of Purchase PDFs and lightweight <code>.duecove</code> backup archives are created locally and only leave your device if you explicitly export or share them.</li>
-        <li><strong>App Group sharing</strong>: Duecove uses a private on-device App Group container solely to share deadline summaries with your Home Screen and Lock Screen widgets and to pass receipts you explicitly share via the iOS Share Sheet.</li>
+        <li><strong>Text recognition &amp; on-device extraction</strong>: Text recognition and structured field extraction (store, date, total, order number, and printed return dates) run strictly on your device using Apple's Vision framework, NaturalLanguage, and (on supported devices) on-device Apple Intelligence <code>FoundationModels</code>. Images, PDFs, and order text are never uploaded to third-party servers.</li>
+        <li><strong>Safari Order Clipper (optional)</strong>: The Duecove Safari Web Extension requests only <code>activeTab</code>, <code>scripting</code>, and <code>nativeMessaging</code> permissions. It never reads your browsing history or runs in the background. It reads visible text solely on the active order page when you explicitly tap <em>Clip Order to Duecove</em>, and passes that clip locally through your device's App Group container.</li>
+        <li><strong>Shortcuts Email Automation &amp; Paste</strong>: If you set up an Apple Shortcuts Email Automation with Duecove's <em>Log Receipt from Text</em> action, or explicitly paste order text via iOS Paste, Duecove parses that text on your device without signing in to your email or syncing to a cloud server.</li>
+        <li><strong>Claim Packet PDFs and backups</strong>: Generated Proof of Purchase PDFs and portable <code>.duecove</code> backup archives are created locally and only leave your device if you explicitly export or share them.</li>
+        <li><strong>App Group sharing</strong>: Duecove uses a private on-device App Group container solely to share deadline summaries with your Home Screen and Lock Screen widgets and to pass receipts you explicitly share via the iOS Share Sheet or Safari Order Clipper.</li>
       </ul>
 
       <hr class="seam">
@@ -462,7 +464,8 @@
         <li><strong>Photo Library</strong>: Used only when you choose a receipt photo or order screenshot to attach.</li>
         <li><strong>Notifications</strong>: Used only for local return-deadline and warranty-expiration reminders scheduled on your device.</li>
         <li><strong>Calendar (write-only)</strong>: Used only when you tap Calendar on a purchase slip to add a deadline event.</li>
-        <li><strong>Face ID / Passcode</strong>: Used only if you enable Privacy Lock in Settings to protect your cove locally.</li>
+        <li><strong>Face ID / Touch ID / Passcode</strong>: Used only if you enable Privacy Lock in Settings to protect your cove locally.</li>
+        <li><strong>Safari Extension (activeTab only)</strong>: Used only when enabled in Safari Settings and only on the specific page where you tap Duecove.</li>
       </ul>
 
       <hr class="seam">
@@ -470,8 +473,18 @@
       <h3>Your control and deletion</h3>
       <p>Because your data never leaves your device, you have complete control over it at all times. You can delete any individual purchase slip inside the app, export a portable <code>.duecove</code> backup from Settings, or erase all local data by uninstalling Duecove.</p>
 
+      <hr class="seam">
+
+      <h3>Disclaimer &amp; limitation of liability</h3>
+      <ul>
+        <li><strong>Organizational aid only</strong>: Duecove is provided on an "as-is" and "as-available" basis to help you organize personal purchase records. Automated OCR, on-device AI extraction, and reminder notifications may occasionally misread text or be delayed or suppressed by iOS system settings (such as Focus modes, Do Not Disturb, or notification limits).</li>
+        <li><strong>Verify policies &amp; retain originals</strong>: You are solely responsible for verifying return cutoffs, restocking rules, and warranty terms directly with the retailer, manufacturer, or card issuer, and for retaining original physical or retailer-issued receipts where required for returns, warranties, insurance, or tax purposes.</li>
+        <li><strong>Claim Packet PDFs</strong>: Exported Claim Packet PDFs are user-compiled summaries and do not constitute legal advice or retailer-certified documentation.</li>
+        <li><strong>On-device storage &amp; backups</strong>: Because Duecove stores all data on your device without cloud servers, uninstalling the app or losing your device permanently removes unbacked-up records. Note that lightweight <code>.duecove</code> backups store purchase records and file links; when transferring to a new device, back up your <code>On My iPhone &gt; Duecove/Receipts</code> folder as well.</li>
+      </ul>
+
       <h3>Privacy contact</h3>
-      <p>If you have any questions about this Privacy Policy, email <a href="mailto:avadlapatla.apps+duecove@gmail.com" style="color: var(--seaglass);">avadlapatla.apps+duecove@gmail.com</a>.</p>
+      <p>If you have any questions about this Privacy Policy or disclaimer, email <a href="mailto:avadlapatla.apps+duecove@gmail.com" style="color: var(--seaglass);">avadlapatla.apps+duecove@gmail.com</a>.</p>
     </section>
 
     <section class="slip" id="support" aria-labelledby="support-heading">

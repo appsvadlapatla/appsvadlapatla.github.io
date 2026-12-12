@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Sliptray · Privacy Policy &amp; Support</title>
+  <meta name="description" content="Privacy Policy and Support for Sliptray: keep the screenshots you need organized on your iPhone and iPad, with no account or cloud sync.">
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      /* Warm archival desk & brass sorting tray tokens (from SliptrayTheme) */
+      --canvas-light: #f7f3eb;
+      --canvas-dark: #141312;
+      --paper-light: #fffefc;
+      --paper-dark: #211f1c;
+      --tray-light: #eee8dc;
+      --tray-dark: #2b2724;
+      --hairline-light: #dad2c5;
+      --hairline-dark: #403b36;
+      --hero-light: #241e19;
+      --hero-dark: #211c17;
+
+      --ink-primary-light: #201b17;
+      --ink-primary-dark: #f5efe7;
+      --ink-secondary-light: #5c5249;
+      --ink-secondary-dark: #b3a698;
+      --ink-tertiary-light: #6d6257;
+      --ink-tertiary-dark: #93877b;
+
+      --brass-light: #94541a;
+      --brass-dark: #e29a4e;
+      --brass-wash-light: #f4e8d8;
+      --brass-wash-dark: #332517;
+      --sage-light: #356348;
+      --sage-dark: #75ba8f;
+      --sage-wash-light: #e5f0e9;
+      --sage-wash-dark: #1b2c22;
+
+      /* Fallback assignments for browsers without light-dark() */
+      --canvas: var(--canvas-light);
+      --paper: var(--paper-light);
+      --tray: var(--tray-light);
+      --hairline: var(--hairline-light);
+      --hero: var(--hero-light);
+      --ink-primary: var(--ink-primary-light);
+      --ink-secondary: var(--ink-secondary-light);
+      --ink-tertiary: var(--ink-tertiary-light);
+      --brass: var(--brass-light);
+      --brass-wash: var(--brass-wash-light);
+      --sage: var(--sage-light);
+      --sage-wash: var(--sage-wash-light);
+
+      --font-serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: var(--canvas-dark);
+        --paper: var(--paper-dark);
+        --tray: var(--tray-dark);
+        --hairline: var(--hairline-dark);
+        --hero: var(--hero-dark);
+        --ink-primary: var(--ink-primary-dark);
+        --ink-secondary: var(--ink-secondary-dark);
+        --ink-tertiary: var(--ink-tertiary-dark);
+        --brass: var(--brass-dark);
+        --brass-wash: var(--brass-wash-dark);
+        --sage: var(--sage-dark);
+        --sage-wash: var(--sage-wash-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --canvas: light-dark(var(--canvas-light), var(--canvas-dark));
+        --paper: light-dark(var(--paper-light), var(--paper-dark));
+        --tray: light-dark(var(--tray-light), var(--tray-dark));
+        --hairline: light-dark(var(--hairline-light), var(--hairline-dark));
+        --hero: light-dark(var(--hero-light), var(--hero-dark));
+        --ink-primary: light-dark(var(--ink-primary-light), var(--ink-primary-dark));
+        --ink-secondary: light-dark(var(--ink-secondary-light), var(--ink-secondary-dark));
+        --ink-tertiary: light-dark(var(--ink-tertiary-light), var(--ink-tertiary-dark));
+        --brass: light-dark(var(--brass-light), var(--brass-dark));
+        --brass-wash: light-dark(var(--brass-wash-light), var(--brass-wash-dark));
+        --sage: light-dark(var(--sage-light), var(--sage-dark));
+        --sage-wash: light-dark(var(--sage-wash-light), var(--sage-wash-dark));
+      }
+    }
+
+    html {
+      accent-color: var(--brass);
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: color-mix(in srgb, var(--canvas) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-tertiary);
+    }
+
+    nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--ink-primary);
+      font-size: 0.86rem;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background-color: var(--paper);
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      border-color: var(--brass);
+      color: var(--brass);
+      outline: none;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .desk-hero {
+      background-color: var(--hero);
+      color: #f5efe7;
+      border-radius: 22px;
+      padding: 28px 26px;
+      margin-bottom: 28px;
+      border: 1px solid rgba(226, 154, 78, 0.32);
+    }
+
+    .desk-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #e29a4e;
+      margin: 0 0 8px;
+    }
+
+    .desk-hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 4vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 10px;
+      color: #f5efe7;
+    }
+
+    .desk-hero p {
+      margin: 0;
+      color: #d6cabd;
+      max-width: 58ch;
+    }
+
+    .card {
+      background-color: var(--paper);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+      scroll-margin-top: 76px;
+    }
+
+    .card-meta {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-tertiary);
+      margin: 0 0 6px;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin: 0 0 14px;
+      color: var(--ink-primary);
+    }
+
+    h3 {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 20px 0 8px;
+      color: var(--ink-primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink-secondary);
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background-color: var(--tray);
+      color: var(--ink-primary);
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+
+    a {
+      color: var(--brass);
+    }
+
+    .seam {
+      border: 0;
+      border-top: 1px dashed var(--hairline);
+      margin: 22px 0;
+    }
+
+    .summary-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--sage);
+      background-color: var(--sage-wash);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .tray-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 6px;
+    }
+
+    .tray-pill {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--brass);
+      background-color: var(--brass-wash);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .contact-card {
+      background-color: var(--tray);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 16px 0 22px;
+    }
+
+    .contact-card p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .button-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      background-color: var(--hero);
+      color: #f5efe7;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 10px 18px;
+      border-radius: 11px;
+      border: 1px solid rgba(226, 154, 78, 0.35);
+    }
+
+    .button-primary:hover,
+    .button-primary:focus-visible {
+      opacity: 0.92;
+      outline: 2px solid var(--brass);
+      outline-offset: 2px;
+    }
+
+    .accordion {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .accordion details {
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      background-color: var(--canvas);
+      padding: 2px 16px;
+    }
+
+    .accordion summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.65ch;
+      padding: 13px 0;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--ink-primary);
+    }
+
+    .accordion summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion summary::before {
+      content: "";
+      inline-size: 0.95em;
+      block-size: 0.95em;
+      flex-shrink: 0;
+      background-color: currentColor;
+      mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 6l4.5 4.5L12.5 6'/%3E%3C/svg%3E") no-repeat center / contain;
+      -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M3.5 6l4.5 4.5L12.5 6'/%3E%3C/svg%3E") no-repeat center / contain;
+      rotate: -90deg;
+    }
+
+    .accordion details[open] > summary::before {
+      rotate: 0deg;
+    }
+
+    .accordion details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+
+    .accordion details:not([open])::details-content {
+      block-size: 0;
+    }
+
+    .accordion details p {
+      padding-bottom: 14px;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .accordion summary::before {
+        transition: rotate 0.2s ease;
+      }
+      .accordion details::details-content {
+        transition: block-size 0.26s ease-in-out, content-visibility 0.26s ease-in-out;
+        transition-behavior: allow-discrete;
+      }
+    }
+
+    footer {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-tertiary);
+      padding-top: 10px;
+    }
+
+    @media (max-width: 560px) {
+      .brand-tag {
+        display: none;
+      }
+      .desk-hero,
+      .card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-name">Sliptray</span>
+        <span class="brand-tag">Sort · Search · Clean Captures</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#privacy">Privacy</a>
+        <a href="#support">Support</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="desk-hero" aria-label="Overview">
+      <p class="desk-eyebrow">Screenshot Organizer for iPhone &amp; iPad</p>
+      <h1>Privacy Policy &amp; Support</h1>
+      <p>Keep the screenshots you need organized on your device, with no account, cloud sync, or tracking.</p>
+    </section>
+
+    <section class="card" id="privacy" aria-labelledby="privacy-heading">
+      <p class="card-meta">Last updated: December 12, 2026</p>
+      <h2 id="privacy-heading">Privacy Policy</h2>
+      <span class="summary-pill">Data Not Collected · Stored on Your Device</span>
+
+      <p>Sliptray keeps your screenshots, extracted text, notes, and trays on your iPhone or iPad. We do not run user accounts, analytics SDKs, advertising frameworks, or external servers that receive your images or data.</p>
+
+      <h3>Where your data lives</h3>
+      <ul>
+        <li><strong>Local library and slip previews</strong>: Your organized slips, extracted pickup codes, addresses, prices, and notes are stored locally in SwiftData alongside compressed JPEG previews. Both the database and saved slip images use iOS complete file protection and are excluded from unencrypted backups.</li>
+        <li><strong>Text and barcode reading</strong>: Text, QR codes, barcodes, links, phone numbers, addresses, prices, and expiry dates are extracted locally using Apple's Vision framework. On supported devices, optional Apple Intelligence (<code>FoundationModels</code>) refines titles and summaries on your device. Images and text are never uploaded to external servers.</li>
+        <li><strong>App Group sharing</strong>: Sliptray uses a private App Group container (<code>group.com.abhinav.Sliptray</code>) solely to share a lightweight summary with your Home Screen, Lock Screen, and Control Center widgets and to pass screenshots you file from the iOS Share Extension.</li>
+        <li><strong>Biometric lock and automatic redaction</strong>: When you enable Privacy Lock in the Clean tab, Sliptray requires Face ID, Touch ID, or your device passcode via Apple's LocalAuthentication framework, blurs the app in the App Switcher, clears the local CoreSpotlight search index, and redacts sensitive slip titles and codes from widgets, Siri responses, and expiry reminders.</li>
+        <li><strong>Short-lived device clipboard</strong>: Copying a pickup code or Wi-Fi password from Sliptray or its widget keeps the copied text on this device (not shared over Universal Clipboard) and clears it after 2 minutes.</li>
+        <li><strong>JSON backups</strong>: Backups exported from the Clean tab are created when you tap Export Backup and only leave your device if you choose to save or share them through the iOS Share Sheet.</li>
+      </ul>
+
+      <hr class="seam">
+
+      <h3>Optional iOS permissions</h3>
+      <ul>
+        <li><strong>Photos</strong>: Used to scan your Screenshots album locally and, when you confirm in the Clean tab, move completed or expired originals to Photos' Recently Deleted album. You can also add individual screenshots with the system Photo Picker or Share Extension without granting full Photos access.</li>
+        <li><strong>Notifications</strong>: Used only for local alerts before saved pickup codes or tickets expire.</li>
+        <li><strong>Face ID / Touch ID / Passcode</strong>: Used only when you turn on Privacy Lock in the Clean tab. Sliptray never accesses or stores biometric data.</li>
+      </ul>
+
+      <hr class="seam">
+
+      <h3>Your control and deletion</h3>
+      <p>Because your data stays on your device, you control it at all times. You can delete individual slips, clear completed slips from Sliptray only or from Apple Photos (with Apple's confirmation dialog), export a JSON backup from the Clean tab, or uninstall Sliptray to remove all local data.</p>
+
+      <hr class="seam">
+
+      <h3>Before you sweep &amp; disclaimer</h3>
+      <ul>
+        <li><strong>Verify important details</strong>: Automated text, barcode, and expiry detection can occasionally miss details. Double-check important pickup codes, tickets, or records before deleting originals from Photos.</li>
+        <li><strong>Local alerts and backups</strong>: Local expiry reminders depend on iOS settings (such as Focus modes) and should not be relied on as critical alarms. Because Sliptray does not sync to external servers, export a JSON backup in the Clean tab whenever you want an independent copy of your slips.</li>
+      </ul>
+
+      <h3>Privacy contact</h3>
+      <p>Questions about this Privacy Policy? Email <a href="mailto:avadlapatla.apps+sliptray@gmail.com">avadlapatla.apps+sliptray@gmail.com</a>.</p>
+    </section>
+
+    <section class="card" id="support" aria-labelledby="support-heading">
+      <p class="card-meta">Sliptray 1.0 · iPhone, iPhone Duo &amp; iPad · iOS 26.0+</p>
+      <h2 id="support-heading">Support</h2>
+      <p>Need help with sorting screenshots, cleaning Photos, widgets, backups, or Siri Shortcuts? Send us a note and we will get back to you promptly.</p>
+
+      <div class="tray-strip" aria-label="Sliptray trays">
+        <span class="tray-pill">Inbox</span>
+        <span class="tray-pill">Places</span>
+        <span class="tray-pill">Codes</span>
+        <span class="tray-pill">To Buy</span>
+        <span class="tray-pill">Recipes</span>
+        <span class="tray-pill">Read &amp; Watch</span>
+        <span class="tray-pill">Notes</span>
+      </div>
+
+      <div class="contact-card">
+        <div>
+          <p><strong>Email support</strong></p>
+          <p>Include your iOS version, device model, and a short note about what happened.</p>
+        </div>
+        <a class="button-primary" href="mailto:avadlapatla.apps+sliptray@gmail.com?subject=Sliptray%20Support">avadlapatla.apps+sliptray@gmail.com</a>
+      </div>
+
+      <hr class="seam">
+
+      <section class="accordion" id="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently asked questions</h2>
+
+        <details>
+          <summary>Can I use Sliptray without granting full Photos access?</summary>
+          <p>Yes. You can pick individual screenshots manually through Apple's Photo Picker, file screenshots straight from the iOS screenshot preview sheet using the Sliptray Share Extension, or load built-in Sample Slips from the Clean tab to explore the app first.</p>
+        </details>
+
+        <details>
+          <summary>How does Sift work?</summary>
+          <p>Open the <strong>Sift</strong> tab to triage your Inbox one screenshot at a time. Swipe right to file a slip into its suggested tray (Places, Codes, To Buy, Recipes, Read &amp; Watch, or Notes), or swipe left to stamp it Done and send it to your Cleanup Queue.</p>
+        </details>
+
+        <details>
+          <summary>Does sweeping delete screenshots from Apple Photos immediately?</summary>
+          <p>Never without your confirmation. In the <strong>Clean</strong> tab, tapping Sweep lets you choose <strong>Clear from Sliptray Only</strong> or <strong>Clear &amp; Delete from Photos</strong>. When deleting from Photos, Apple Photos asks for final confirmation and moves originals to your Recently Deleted album.</p>
+        </details>
+
+        <details>
+          <summary>How do Widgets, Spotlight, Share Extension, and Siri Shortcuts work?</summary>
+          <p>Add Sliptray widgets to your Home Screen, Lock Screen, or Control Center to check your Inbox count or copy an expiring pickup code in one tap. Search text inside any saved screenshot from iOS Spotlight, file captures straight from the iOS Share menu, or ask Siri: <em>"Find my latest pickup code in Sliptray"</em>, <em>"Sift my screenshots in Sliptray"</em>, or <em>"Check screenshot clutter in Sliptray"</em>.</p>
+        </details>
+
+        <details>
+          <summary>How does Privacy Lock protect my slips?</summary>
+          <p>Turn on <strong>Lock Desk</strong> in the <strong>Clean</strong> tab to lock Sliptray with Face ID, Touch ID, or your device passcode. While enabled, Sliptray blurs in the App Switcher, clears Spotlight entries, and redacts sensitive slip titles and codes from widgets, Siri responses, and expiry reminders.</p>
+        </details>
+
+        <details>
+          <summary>How do I back up or restore my slips?</summary>
+          <p>Open the <strong>Clean</strong> tab and tap <strong>Export Backup</strong> to save a JSON copy of your slips to Files. Tap <strong>Restore Backup</strong> anytime to import slips from an exported Sliptray JSON file.</p>
+        </details>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Sliptray · Keep the screenshots you need.
+  </footer>
+</body>
+</html>
